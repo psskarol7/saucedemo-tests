@@ -1,0 +1,23 @@
+{
+  "name": "saucedemo-tests",
+  "version": "1.0.0",
+  "description": "Tento repozitár obsahuje automatizované testy pre webovú aplikáciu [SauceDemo](https://www.saucedemo.com/) vypracované v **Playwright** s použitím **TypeScript**-u.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": " playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
